@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahmed Ata Abdelaziz — Civil Engineer, Technical Office Manager</title>
+<meta name="description" content="Civil engineer with 9+ years in concrete and steel-structure projects across Egypt. Technical Office Manager at EDGE. Available January 2027, Egypt and Saudi Arabia.">
+<meta name="author" content="Ahmed Ata Abdelaziz">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Ahmed Ata Abdelaziz — Civil Engineer">
+<meta property="og:description" content="9+ years in concrete and steel-structure construction. Technical Office Manager at EDGE. Available January 2027 — Egypt &amp; Saudi Arabia.">
+<meta property="og:locale" content="en_GB">
+<style>
+  :root{
+    --ink:#101c2b;
+    --body:#2b3745;
+    --muted:#5d6b7a;
+    --line:#dfe4ea;
+    --line-soft:#eef1f4;
+    --accent:#9a5f2d;
+    --paper:#ffffff;
+    --wash:#f7f8f9;
+    --max:820px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--wash);
+    color:var(--body);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:16px;
+    line-height:1.55;
+    font-feature-settings:"kern" 1,"liga" 1;
+  }
+  .sheet{
+    max-width:var(--max);
+    margin:0 auto;
+    background:var(--paper);
+    padding:52px 56px 40px;
+  }
+
+  /* ---------- header ---------- */
+  header{border-bottom:2px solid var(--ink);padding-bottom:22px}
+  h1{
+    margin:0;
+    font-size:34px;
+    line-height:1.1;
+    letter-spacing:-0.015em;
+    font-weight:700;
+    color:var(--ink);
+    text-transform:uppercase;
+  }
+  .role{
+    margin:10px 0 0;
+    font-size:15px;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    color:var(--accent);
+    font-weight:600;
+  }
+  .contact{
+    margin:16px 0 0;
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px 18px;
+    font-size:14.5px;
+    color:var(--muted);
+  }
+  .contact a{color:var(--body);text-decoration:none;border-bottom:1px solid var(--line)}
+  .contact a:hover{border-bottom-color:var(--accent);color:var(--ink)}
+  .contact .dot{color:var(--line);align-self:center}
+  .avail{
+    margin:14px 0 0;
+    font-size:13px;
+    letter-spacing:.04em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+  .avail strong{color:var(--ink);font-weight:600}
+
+  /* ---------- sections ---------- */
+  section{margin-top:34px}
+  h2{
+    margin:0 0 16px;
+    font-size:12px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    font-weight:700;
+    color:var(--ink);
+    padding-bottom:7px;
+    border-bottom:1px solid var(--line);
+  }
+  p{margin:0 0 12px}
+  .lede{font-size:16.5px;line-height:1.62;color:var(--body)}
+  .lede strong{color:var(--ink);font-weight:600}
+
+  /* ---------- numbers ---------- */
+  .facts{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:1px;
+    background:var(--line);
+    border:1px solid var(--line);
+    margin-top:26px;
+  }
+  .fact{background:var(--paper);padding:14px 14px 13px}
+  .fact .n{display:block;font-size:19px;font-weight:700;color:var(--ink);letter-spacing:-0.01em}
+  .fact .k{display:block;margin-top:3px;font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+
+  /* ---------- experience ---------- */
+  .employer{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:4px}
+  .employer h3{margin:0;font-size:19px;color:var(--ink);letter-spacing:-0.01em}
+  .employer .where{font-size:14.5px;color:var(--muted)}
+  .employer .span{font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:var(--accent);font-weight:600;white-space:nowrap}
+
+  .job{padding:16px 0 15px;border-top:1px solid var(--line-soft)}
+  .job:first-of-type{border-top:1px solid var(--line)}
+  .job-head{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
+  .job-title{font-weight:600;color:var(--ink);font-size:15.5px}
+  .job-dates{font-size:13.5px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+  .project{margin:5px 0 0;font-size:15px;color:var(--body)}
+  .project .name{font-weight:600;color:var(--ink)}
+  .project .meta{color:var(--muted)}
+  .job ul{margin:8px 0 0;padding-left:17px}
+  .job li{margin:0 0 5px;font-size:15px}
+  .job li::marker{color:var(--accent)}
+
+  .earlier{margin-top:6px}
+  .earlier .row{
+    display:flex;justify-content:space-between;gap:14px;
+    padding:7px 0;border-top:1px solid var(--line-soft);font-size:14.5px;
+  }
+  .earlier .row .r{color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+
+  /* ---------- projects table ---------- */
+  table{width:100%;border-collapse:collapse;font-size:14.5px}
+  thead th{
+    text-align:left;font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--muted);font-weight:600;padding:0 10px 8px 0;border-bottom:1px solid var(--line);
+  }
+  tbody td{padding:9px 10px 9px 0;border-bottom:1px solid var(--line-soft);vertical-align:top}
+  tbody tr:last-child td{border-bottom:0}
+  td.proj{color:var(--ink);font-weight:600}
+  td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+  th.num{text-align:right}
+  td.val{text-align:right;padding-right:20px}
+  td.yr,th.yr{text-align:right;padding-right:0}
+
+  /* ---------- two column blocks ---------- */
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+  .skills{list-style:none;margin:0;padding:0}
+  .skills li{
+    display:flex;justify-content:space-between;gap:12px;
+    padding:7px 0;border-bottom:1px solid var(--line-soft);font-size:14.5px;
+  }
+  .skills li span:first-child{color:var(--ink);font-weight:500}
+  .skills li span:last-child{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.05em}
+  .plain{list-style:none;margin:0;padding:0}
+  .plain li{padding:7px 0;border-bottom:1px solid var(--line-soft);font-size:14.5px}
+  .plain li:last-child{border-bottom:0}
+  .plain .when{color:var(--muted)}
+  .edu-school{font-weight:600;color:var(--ink)}
+  .note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+
+  footer{
+    margin-top:36px;padding-top:16px;border-top:2px solid var(--ink);
+    display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+    font-size:12.5px;color:var(--muted);
+  }
+
+  .print-btn{
+    position:fixed;right:18px;bottom:18px;z-index:10;
+    background:var(--ink);color:#fff;border:0;border-radius:999px;
+    padding:12px 20px;font-size:14px;font-weight:600;letter-spacing:.02em;
+    box-shadow:0 6px 18px rgba(16,28,43,.22);cursor:pointer;font-family:inherit;
+  }
+  .print-btn:hover{background:#1c3247}
+
+  /* ---------- phone ---------- */
+  @media (max-width:640px){
+    .sheet{padding:30px 20px 28px}
+    h1{font-size:26px}
+    .role{font-size:13px}
+    .contact{flex-direction:column;gap:2px}
+    .contact .dot{display:none}
+    .contact a{border-bottom:0;align-self:flex-start}
+    .contact span{align-self:flex-start}
+    .facts{grid-template-columns:1fr 1fr}
+    .cols{grid-template-columns:1fr;gap:26px}
+    .job-head{flex-direction:column;gap:2px}
+    .job-dates{font-size:12.5px}
+    table{font-size:13.5px}
+    thead th{font-size:10px}
+    .employer{gap:4px}
+    .earlier .row{flex-direction:column;gap:1px}
+    .earlier .row .r{font-size:12.5px}
+  }
+
+  /* ---------- print ---------- */
+  @page{size:A4;margin:13mm 14mm}
+  @media print{
+    body{background:#fff;font-size:9.6pt;line-height:1.42}
+    .sheet{max-width:none;margin:0;padding:0}
+    .print-btn{display:none}
+    a{color:inherit;text-decoration:none;border-bottom:0!important}
+    h1{font-size:22pt}
+    .role{font-size:9.5pt;margin-top:5pt}
+    .contact{font-size:9pt;margin-top:8pt;gap:4pt 12pt}
+    .avail{font-size:8pt;margin-top:6pt}
+    header{padding-bottom:10pt}
+    section{margin-top:13pt}
+    h2{font-size:8pt;margin-bottom:8pt;padding-bottom:4pt}
+    .lede{font-size:9.8pt;line-height:1.45}
+    .facts{margin-top:12pt}
+    .fact{padding:6pt 8pt}
+    .fact .n{font-size:12pt}
+    .fact .k{font-size:7pt}
+    .employer h3{font-size:12pt}
+    .employer .span{font-size:8pt}
+    .job{padding:7pt 0 6pt;break-inside:avoid}
+    .job-title{font-size:9.6pt}
+    .job-dates,.project{font-size:8.8pt}
+    .job li{font-size:8.8pt;margin-bottom:2pt}
+    .earlier .row{font-size:8.6pt;padding:3pt 0;break-inside:avoid}
+    table{font-size:8.6pt}
+    thead th{font-size:7pt;padding-bottom:4pt}
+    tbody td{padding:4pt 8pt 4pt 0}
+    tbody tr{break-inside:avoid}
+    .skills li,.plain li{font-size:8.6pt;padding:3pt 0}
+    .note{font-size:8pt}
+    footer{margin-top:14pt;padding-top:8pt;font-size:7.5pt}
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header>
+    <h1>Ahmed Ata Abdelaziz</h1>
+    <p class="role">Civil Engineer &middot; Technical Office Manager</p>
+    <p class="contact">
+      <a href="tel:+201065553009">+20 106 555 3009</a>
+      <span class="dot">|</span>
+      <a href="mailto:ahmedins127@gmail.com">ahmedins127@gmail.com</a>
+      <span class="dot">|</span>
+      <span>Qalyubia, Egypt</span>
+    </p>
+    <p class="avail"><strong>Available January 2027</strong> &middot; Egypt and Saudi Arabia</p>
+  </header>
+
+  <section>
+    <p class="lede">
+      Civil engineer with <strong>9+ years</strong> delivering concrete and steel-structure projects for
+      industrial, governmental and commercial clients in Egypt. Currently Technical Office Manager on a
+      <strong>USD 15 million</strong> cable-manufacturing plant, and previously project manager on factories,
+      security facilities and steel canopies. Strong on technical documentation, multidisciplinary coordination
+      and delivery to programme and budget, across projects up to <strong>EGP 1 billion</strong> in value.
+    </p>
+
+    <div class="facts">
+      <div class="fact"><span class="n">9+</span><span class="k">Years in construction</span></div>
+      <div class="fact"><span class="n">EGP 1B</span><span class="k">Largest project delivered</span></div>
+      <div class="fact"><span class="n">30,000 m&sup2;</span><span class="k">Current facility</span></div>
+      <div class="fact"><span class="n">11</span><span class="k">Projects, 2018&ndash;2026</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+
+    <div class="employer">
+      <div>
+        <h3>EDGE &mdash; General Contracting</h3>
+        <div class="where">Egypt &middot; industrial, governmental and commercial projects</div>
+      </div>
+      <div class="span">2018 &ndash; Present</div>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <div class="job-title">Technical Office Manager</div>
+        <div class="job-dates">Feb 2025 &ndash; Present</div>
+      </div>
+      <p class="project"><span class="name">COFICAB Electrical Cables Factory</span>, 10th of Ramadan &mdash;
+        <span class="meta">30,000 m&sup2; plant, approx. USD 15 million</span></p>
+      <ul>
+        <li>Leads the technical office for the construction of the plant: drawings and shop drawings, quantity take-offs, technical submittals and method statements.</li>
+        <li>Coordinates structural, architectural and MEP disciplines and the interfaces between client, consultant and subcontractors.</li>
+        <li>Controls document registers, revisions and technical queries, and checks execution against specification.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <div class="job-title">Technical Office Manager</div>
+        <div class="job-dates">May 2024 &ndash; Jan 2025</div>
+      </div>
+      <p class="project"><span class="name">Administration Building, El Gomhouria Pharmaceuticals</span>, New Administrative Capital &mdash;
+        <span class="meta">14-storey headquarters, approx. 3,000 m&sup2; built-up</span></p>
+      <ul>
+        <li>Oversaw technical office activity and coordinated engineering disciplines across the building.</li>
+        <li>Reviewed technical documentation and secured compliance with project requirements and specifications.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <div class="job-title">Project Manager</div>
+        <div class="job-dates">Feb 2024 &ndash; Apr 2024</div>
+      </div>
+      <p class="project"><span class="name">Cable Manufacturing Factory</span>, Giza &mdash;
+        <span class="meta">3,240 m&sup2; steel structure, built-up sections</span></p>
+      <ul>
+        <li>Delivered the factory within the approved budget and programme, from steel erection to handover.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <div class="job-title">Project Manager</div>
+        <div class="job-dates">Jun 2023 &ndash; Jan 2024</div>
+      </div>
+      <p class="project"><span class="name">Qalyubia Security Directorate Development</span>, Qalyubia &mdash;
+        <span class="meta">renovation of a 1999 building</span></p>
+      <ul>
+        <li>Managed the renovation and upgrade of the building, including modern glass façades and GRP cladding.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <div class="job-title">Project Manager</div>
+        <div class="job-dates">Mar 2023 &ndash; May 2023</div>
+      </div>
+      <p class="project"><span class="name">Main Platform Canopy</span>, Suez &mdash;
+        <span class="meta">840 m&sup2; steel canopy, built-up sections</span></p>
+      <ul>
+        <li>Executed the canopy works with structural stability and efficient site sequencing.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <div class="job-title">Project Manager</div>
+        <div class="job-dates">Mar 2022 &ndash; Feb 2023</div>
+      </div>
+      <p class="project"><span class="name">Civil Defence Facility</span> &mdash;
+        <span class="meta">15 buildings, administrative offices, training grounds and sewage treatment station</span></p>
+      <ul>
+        <li>Led construction and development of the full facility, coordinating all trades and site works.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <div class="job-title">Site Manager</div>
+        <div class="job-dates">May 2021 &ndash; Feb 2022</div>
+      </div>
+      <p class="project"><span class="name">Cairo Security Directorate</span> &mdash;
+        <span class="meta">30,000 m&sup2; facility</span></p>
+      <ul>
+        <li>Supervised construction through to high-quality finishes and landscaping.</li>
+      </ul>
+    </div>
+
+    <div class="earlier">
+      <div class="row">
+        <span>Project Manager &middot; Industrial zone factory roof development &mdash; 10 factory roofs, drainage upgrades and structural reinforcement</span>
+        <span class="r">Dec 2020 &ndash; Apr 2021</span>
+      </div>
+      <div class="row">
+        <span>Project Manager &middot; Soap manufacturing factory &mdash; 4,500 m&sup2; steel frame factory</span>
+        <span class="r">Jan 2020 &ndash; Nov 2020</span>
+      </div>
+      <div class="row">
+        <span>Site Manager &middot; Automotive manufacturing factory &mdash; 12,000 m&sup2;, advanced truss systems</span>
+        <span class="r">Apr 2019 &ndash; Sep 2019</span>
+      </div>
+      <div class="row">
+        <span>Site Manager &middot; Rehabilitation and correction centre &mdash; seven 5-storey steel buildings and a hotel building</span>
+        <span class="r">May 2018 &ndash; Mar 2019</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Selected projects</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Project</th>
+          <th>Structure</th>
+          <th>Role</th>
+          <th class="num">Value</th>
+          <th class="num yr">Year</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="proj">COFICAB Electrical Cables Factory</td>
+          <td>Steel, built-up sections</td>
+          <td>Technical Office Manager</td>
+          <td class="num val">USD 15M</td>
+          <td class="num yr">2025&ndash;26</td>
+        </tr>
+        <tr>
+          <td class="proj">Cable Manufacturing Factory, Giza</td>
+          <td>Steel, built-up sections</td>
+          <td>Project Manager</td>
+          <td class="num val">EGP 200M</td>
+          <td class="num yr">2024</td>
+        </tr>
+        <tr>
+          <td class="proj">Cairo Security Directorate</td>
+          <td>Concrete</td>
+          <td>Site Manager</td>
+          <td class="num val">EGP 1B</td>
+          <td class="num yr">2022</td>
+        </tr>
+        <tr>
+          <td class="proj">Soap Manufacturing Factory</td>
+          <td>Steel frame</td>
+          <td>Project Manager</td>
+          <td class="num val">EGP 150M</td>
+          <td class="num yr">2020</td>
+        </tr>
+        <tr>
+          <td class="proj">Armor Factory</td>
+          <td>Steel truss</td>
+          <td>Site Engineer</td>
+          <td class="num val">EGP 300M</td>
+          <td class="num yr">2018</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="note">Projects listed are a selection of the most relevant work, not a complete list.</p>
+  </section>
+
+  <section>
+    <div class="cols">
+      <div>
+        <h2>Skills</h2>
+        <ul class="skills">
+          <li><span>AutoCAD</span><span>Advanced</span></li>
+          <li><span>Tekla Structures</span><span>Advanced</span></li>
+          <li><span>SAP2000</span><span>Proficient</span></li>
+          <li><span>Primavera P6</span><span>Proficient</span></li>
+          <li><span>Microsoft Office</span><span>Proficient</span></li>
+          <li><span>Quantity surveying &amp; BOQ</span><span>Proficient</span></li>
+          <li><span>Team leadership</span><span>Proficient</span></li>
+          <li><span>Problem solving &amp; workflow</span><span>Proficient</span></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Education</h2>
+        <ul class="plain">
+          <li>
+            <span class="edu-school">B.Sc. Civil Engineering</span><br>
+            Benha University &middot; 2011&ndash;2016 &middot; Very Good
+          </li>
+        </ul>
+
+        <h2 style="margin-top:26px">Training</h2>
+        <ul class="plain">
+          <li>Structural Engineering Software Training<br><span class="when">Cairo University, 2015</span></li>
+          <li>Site Engineer Preparation Training<br><span class="when">Arab Contractors, 2014</span></li>
+        </ul>
+
+        <h2 style="margin-top:26px">Languages</h2>
+        <ul class="plain">
+          <li>Arabic &mdash; native</li>
+          <li>English &mdash; professional working (B2)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Company</h2>
+    <p style="font-size:14.5px;margin:0">
+      <strong style="color:var(--ink)">Founder &amp; owner, IEC &mdash; Integrated Engineering Contracting &amp; Supplies.</strong>
+      A registered contracting company working in general contracting, steel structures and technical-office services:
+      architectural layout, quantity surveying, BOQs, AutoCAD and shop drawings.
+      <a href="https://iec-engineering-eg.github.io/" style="color:var(--accent);text-decoration:none">iec-engineering-eg.github.io</a>
+    </p>
+  </section>
+
+  <footer>
+    <span>Ahmed Ata Abdelaziz &middot; Civil Engineer</span>
+    <span>Full project list and supporting documents available on request.</span>
+  </footer>
+
+</div>
+
+<button class="print-btn" onclick="window.print()">Print / Save as PDF</button>
+</body>
+</html>
